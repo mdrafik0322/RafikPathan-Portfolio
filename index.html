@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafik Pathan - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+</head>
+<body>
+  <header>
+    <nav>
+      <h2 class="logo">RAFIK <span class="Pathan">PATHAN</span></h2>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <script>
+      const hamburger = document.querySelector('.hamburger');
+      const navMenu = document.querySelector('.nav-menu');
+
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
+      });
+
+      document.querySelectorAll('.nav-menu li a').forEach(link => {
+        link.addEventListener('click', () => {
+          hamburger.classList.remove('active');
+          navMenu.classList.remove('active');
+        });
+      });
+    </script>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm <span class="blue-text">Rafik Pathan</span></h1>
+      <h2>Java Developer</h2>
+      <p>
+        Computer Science graduate and software developer with a passion for
+        building innovative technology solutions that solve real-world
+        problems through clean, efficient code.
+      </p>
+      <div class="buttons">
+        <a href="#contact" class="btn-primary">Get In Touch</a>
+        <a href="#projects" class="btn-outline">View Projects</a>
+      </div>
+      <div class="social-icons">
+        <a href="https://github.com/mdrafik0322" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/rafik-pathan-ab7063290/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:rafikpathan0322@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="Profile.jpg" alt="Rafik Pathan">
+      <div class="verified-badge">
+        <i class="fas fa-check-circle"></i>
+      </div>
+    </div>
+  </section>
+  <br><br><br><br>
+  <section class="about-section" id="about">
+    <h1><span class="highlight" >About</span> <span class="highlight-blue">Me</span></h1>
+    
+    <div class="container">
+      <div class="left-box">
+        <h2>My Journey</h2>
+        <p>
+          I'm a Computer Science graduate from STRMUN University with a passion for software development and problem-solving.
+          My journey in technology started with basic programming concepts and has evolved into building practical applications
+          that address real-world challenges.
+        </p>
+        <p>
+          I aim to work with an organization where I can learn new skills and increase my abilities for organizational goals
+          as well as myself. I believe in continuous learning and applying technical knowledge to create innovative solutions.
+        </p>
+
+        <h3>Education</h3>
+        <ul class="education-list">
+          <li class="education-item university">
+            <strong><a href="#"><i class="fas fa-university"></i> Bachelor of Science in Computer Science</a></strong>
+            <span class="education-date">2022–2025</span>
+            <span class="education-institution">STRMUN University</span>
+            <span class="education-grade">CGPA: 8.61</span>
+            <span class="education-description">Focusing on software development</span>
+          </li>
+          <li class="education-item high-school">
+            <strong><a href="#"><i class="fas fa-school"></i> Higher Secondary Certificate (HSC)</a></strong>
+            <span class="education-date">2022</span>
+            <span class="education-institution">Maharashtra State Board</span>
+            <span class="education-grade">Percentage: 73.83%</span>
+            <span class="education-description">Science stream</span>
+          </li>
+          <li class="education-item secondary-school">
+            <strong><a href="#"><i class="fas fa-book"></i> Secondary School Certificate (SSC)</a></strong>
+            <span class="education-date">2020</span>
+            <span class="education-institution">Maharashtra State Board</span>
+            <span class="education-grade">Percentage: 81.80%</span>
+            <span class="education-description">Achieved excellence</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="right-box">
+        <h3>Strengths & Hobbies</h3>
+        <ul>
+          <li>🧠 Hard & Smart Working</li>
+          <li>✔️ Honest & Punctual</li>
+          <li>💬 Good Communication Skills</li>
+          <li>🏐 Playing Volleyball</li>
+        </ul>
+
+        <h3>Personal Details</h3>
+        <p><strong>Father's Name:</strong> Khalil Pathan</p>
+        <p><strong>Date of Birth:</strong> 22-04-2004</p>
+        <p><strong>Gender:</strong> Male</p>
+        <p><strong>Marital Status:</strong> Single</p>
+        <p><strong>Address:</strong><br>At Post Sugaon, tq.Chakur, Dist.Latur, Maharashtra - 413531</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills-section" id="skills">
+    <h1><span class="highlight" >My</span> <span class="highlight-blue">Skills</span></h1>
+    <div class="skills-container">
+      <div class="skill-category">
+        <h3>Programming Languages</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <i class="fas fa-code"></i>
+            <span>C</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-java"></i>
+            <span>Java</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-js"></i>
+            <span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Web Technologies</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <i class="fab fa-html5"></i>
+            <span>HTML5</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-css3-alt"></i>
+            <span>CSS3</span>
+          </div>
+          <div class="skill-item">
+            <i class="fab fa-react"></i>
+            <span>React</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Frameworks & Services</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <i class="fas fa-leaf"></i>
+            <span>Spring</span>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-bolt"></i>
+            <span>Spring Boot</span>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-network-wired"></i>
+            <span>Microservices</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Databases</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <i class="fas fa-database"></i>
+            <span>Oracle-SQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <section class="projects-section" id="projects">
+    <h1><span class="highlight" >My</span> <span class="highlight-blue">Projects</span></h1>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fas fa-code"></i>
+        </div>
+        <h3>E-Commerce Platform</h3>
+        <p>A full-stack e-commerce solution with user authentication, product management, and payment integration.</p>
+        <div class="project-tags">
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>React</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="btn-outline">View Demo</a>
+          <a href="#" class="btn-primary">Source Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <h3>PORTFOLIO</h3>
+        <p>A responsive task management application with real-time updates and collaborative features.</p>
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="btn-outline">View Demo</a>
+          <a href="file:///D:/WebDev/portfolio/index.html#" class="btn-primary">Source Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <i class="fas fa-robot"></i>
+        </div>
+        <h3>AI Chat Bot</h3>
+        <p>An intelligent chatbot powered by machine learning algorithms for customer support automation.</p>
+        <div class="project-tags">
+          <span>Python</span>
+          <span>TensorFlow</span>
+          <span>NLP</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="btn-outline">View Demo</a>
+          <a href="#" class="btn-primary">Source Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="resume-section" id="resume">
+    <h1><span class="highlight" >My</span> <span class="highlight-blue">Resume</span></h1>
+    <div class="resume-container">
+      <div class="resume-actions">
+        <a href="Rafik_Resume.pdf" class="btn-primary" download>
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+        <a href="Rafik_Resume.pdf" class="btn-outline" target="_blank">
+          <i class="fas fa-eye"></i> View Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <h1><span class="highlight" >Contact</span> <span class="highlight-blue">Me</span></h1>
+    <div class="contact-container">
+      <div class="contact-info" >
+        <h3 id="getin">Get in Touch</h3>
+        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+        
+        <div class="contact-details">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>rafikpathan0322@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 9403370158</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <p>Maharashtra, India</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/mdrafik0322" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/rafik-pathan-ab7063290/" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/md_rafik_0322/" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="mailto:rafikpathan0322@gmail.com" class="social-link" target="_blank"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Subject" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <div id="formMessage" class="form-message"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Rafik Pathan. All rights reserved.</p>
+  </footer>
+  
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Get form elements
+      const form = e.target;
+      const formMessage = document.getElementById('formMessage');
+      
+      // Create data object from form fields
+      const data = {
+        name: document.getElementById('name').value,
+        email: document.getElementById('email').value,
+        subject: document.getElementById('subject').value,
+        message: document.getElementById('message').value
+      };
+      
+      // Show loading message
+      formMessage.textContent = 'Sending message...';
+      formMessage.className = 'form-message';
+      formMessage.style.display = 'block';
+      
+      // Send form data to our backend API
+      fetch('/api/contact/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(data)
+      })
+      .then(response => response.json())
+      .then(result => {
+        // Success message
+        formMessage.textContent = result.message;
+        formMessage.className = 'form-message success';
+        formMessage.style.display = 'block';
+        form.reset();
+      })
+      .catch(error => {
+        // Error message
+        formMessage.textContent = 'Error sending message. Please try again.';
+        formMessage.className = 'form-message error';
+        formMessage.style.display = 'block';
+      });
+    });
+  </script>
+</body>
+</html>
